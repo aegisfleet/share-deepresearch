@@ -3,7 +3,7 @@ audio: /share-deepresearch/assets/audio/github-copilot-spaces.mp3
 category: ai
 date: 2025-05-31
 ga4_metrics:
-  avgSessionDuration: 23.365959999999998
+  avgSessionDuration: 23.36596
   pageViews: 5
   users: 5
 layout: topic

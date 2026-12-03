@@ -3,7 +3,7 @@ audio: /share-deepresearch/assets/audio/metabolic-syndrome.mp3
 category: research
 date: 2025-06-16
 ga4_metrics:
-  avgSessionDuration: 3.7402515999999997
+  avgSessionDuration: 7.423838000000001
   pageViews: 4
   users: 5
 layout: topic
