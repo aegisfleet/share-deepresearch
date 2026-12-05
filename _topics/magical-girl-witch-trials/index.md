@@ -4,7 +4,7 @@ category: playful
 date: 2025-09-25
 description: 『魔法少女ノ魔女裁判』の物語構造と世界観を徹底分析し、登場人物たちの心理的葛藤や魔法の本質に迫る。
 ga4_metrics:
-  avgSessionDuration: 5.425807769230769
+  avgSessionDuration: 5.655208230769231
   pageViews: 14
   users: 13
 layout: topic

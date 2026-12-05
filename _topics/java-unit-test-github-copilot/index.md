@@ -3,7 +3,7 @@ audio: /share-deepresearch/assets/audio/java-unit-test-github-copilot.mp3
 category: ai
 date: 2025-06-05
 ga4_metrics:
-  avgSessionDuration: 172.34029682857144
+  avgSessionDuration: 172.3402968285714
   pageViews: 64
   users: 46
 layout: topic
