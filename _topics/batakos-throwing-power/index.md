@@ -3,7 +3,7 @@ audio: /share-deepresearch/assets/audio/batakos-throwing-power.mp3
 category: playful
 date: 2025-06-21
 ga4_metrics:
-  avgSessionDuration: 216.59529475
+  avgSessionDuration: 265.70004458333335
   pageViews: 13
   users: 12
 layout: topic
