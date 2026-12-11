@@ -4,7 +4,7 @@ category: research
 date: 2025-11-25
 description: 日本のデジタル赤字の現状と、これからの見通しについての包括的な調査報告書です。
 ga4_metrics:
-  avgSessionDuration: 12.560445
+  avgSessionDuration: 10.4670375
   pageViews: 6
   users: 3
 layout: topic
