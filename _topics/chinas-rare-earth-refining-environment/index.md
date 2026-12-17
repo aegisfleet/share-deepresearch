@@ -4,7 +4,7 @@ category: research
 date: 2025-11-24
 description: 中国におけるレアアース精錬の環境および健康への影響を、具体的な事例を通じて包括的に評価する報告書。
 ga4_metrics:
-  avgSessionDuration: 119.6673665882353
+  avgSessionDuration: 119.66736658823528
   pageViews: 19
   users: 16
 layout: topic
