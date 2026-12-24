@@ -4,7 +4,7 @@ category: engineering
 date: 2025-09-02
 description: JMeterを使用してブラウザ操作のログから堅牢なテストシナリオを作成する方法を解説します。
 ga4_metrics:
-  avgSessionDuration: 143.8316513157895
+  avgSessionDuration: 132.5383894
   pageViews: 18
   users: 14
 layout: topic
